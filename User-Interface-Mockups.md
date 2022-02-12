@@ -1,7 +1,6 @@
 
 Image of the planned user interface:
-TODO: put image here
-![storyboard](https://user-images.githubusercontent.com/69411983/153728251-575d11d7-0131-4b73-8282-906d4bc06a9f.jpg)
+![Storyboard](https://user-images.githubusercontent.com/78064035/153728637-98da31ee-3d41-4d31-9b49-64a0255ccac7.png)
 
 
 
