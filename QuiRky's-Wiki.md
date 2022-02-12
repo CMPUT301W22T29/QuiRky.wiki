@@ -3,4 +3,5 @@ From what I understand, we need to keep these things in the project wiki:
    - [The CRC cards of our project](https://github.com/CMPUT301W22T29/QuiRky/wiki/CRC-Cards)
    - [User Interface Diagram](https://github.com/CMPUT301W22T29/QuiRky/wiki/Interface)
    - [Our meeting attendance](https://github.com/CMPUT301W22T29/QuiRky/wiki/Attendance)
+   - [Our backlog](https://github.com/CMPUT301W22T29/QuiRky/wiki/Backlog)
    - The UML Diagram, if we choose to make one (Which is optional)
