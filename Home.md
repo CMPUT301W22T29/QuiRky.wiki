@@ -4,4 +4,4 @@ From what I understand, we need to keep these things in the project wiki:
    - [User Interface Diagram](https://github.com/CMPUT301W22T29/QuiRky/wiki/User-Interface-Mockups)
    - [Our meeting minutes](https://github.com/CMPUT301W22T29/QuiRky/wiki/Meeting-Minutes)
    - [Our backlog](https://github.com/CMPUT301W22T29/QuiRky/wiki/Backlog)
-   - The UML Diagram, if we choose to make one (Which is optional)
+   - [The UML Diagram](https://github.com/CMPUT301W22T29/QuiRky/wiki/UML)
