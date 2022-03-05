@@ -9,4 +9,6 @@
 * [Saturday Feb 19](https://docs.google.com/document/d/1JXKle4JmEuKA03D7wTFiNUeSVZI94Av8i-1eouL8w3Q/edit?usp=sharing)
 * [Monday Feb 21](https://docs.google.com/document/d/1_I9ZRa1LLssk7F19yFNh8vRWMClJp7F8a37sKxpZVCU/edit?usp=sharing)
 * [Saturday Feb 26](https://docs.google.com/document/d/1szHUccMifjDASI-7JYfw7aPaPyN46EDGYR8EfAGJh4o/edit?usp=sharing)
+
+**February**
 * [Saturday March 5](https://docs.google.com/document/d/1Ud7WWVgsbpWZSj-QXR1ArfVK7KdyE5NXBM_aXSFngQQ/edit)
