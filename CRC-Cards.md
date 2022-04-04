@@ -1,5 +1,6 @@
 The CRC Cards:
-![CRC](https://user-images.githubusercontent.com/74472891/158217499-3fccb644-caf3-4c1d-a8cc-5dde2cbd1893.jpg)
+![CRC](https://user-images.githubusercontent.com/74472891/161628414-09916fa0-2bd5-4c55-82c7-9db058efd72d.PNG)
+
 
 
 Link to the Diagram:
